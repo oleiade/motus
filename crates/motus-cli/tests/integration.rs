@@ -191,11 +191,11 @@ fn test_memorable_command_analyze_json_output() {
         "password": "chokehold nativity dolly ominous throat",
         "analysis": {
             "strength": "very strong",
-            "guesses": "10^19",
+            "guesses": "10^31",
             "crack_times": {
                 "10/s": "centuries",
                 "100/h": "centuries",
-                "10^10/s": "57 years",
+                "10^10/s": "centuries",
                 "10^4/s": "centuries"
             },
         },
@@ -344,11 +344,11 @@ fn test_random_command_analyze_json_output() {
         "password": "BCHvbvMSgaWAuhBlaBcH",
         "analysis": {
             "strength": "very strong",
-            "guesses": "10^19",
+            "guesses": "10^20",
             "crack_times": {
                 "10/s": "centuries",
                 "100/h": "centuries",
-                "10^10/s": "57 years",
+                "10^10/s": "centuries",
                 "10^4/s": "centuries"
             },
         },
