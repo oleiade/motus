@@ -14,4 +14,4 @@ jobs:
     # Pinned to a commit SHA so a change to oleiade/ci's main branch cannot alter
     # this workflow. The reusable workflow only runs fmt/clippy/build/test and
     # needs no secrets, so none are inherited.
-    uses: oleiade/ci/.github/workflows/rust.yml@074997c38532eb00ccf9d3f70c9bed87911b65c9 # v1.0.0
+    uses: oleiade/ci/.github/workflows/rust.yml@11e1e9c2ffa8f746e6570c9eb8688fda2522c95f # v1.1.0
