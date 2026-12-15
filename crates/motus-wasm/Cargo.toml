@@ -3,7 +3,6 @@ edition = "2024"
 name = "motus-wasm"
 description = "A dead-simple secure password generator WASM library"
 version = "0.5.0"
-homepage = "https://github.com/oleiade/motus"
 repository = "https://github.com/oleiade/motus"
 keywords = ["password", "generator", "wasm", "rust"]
 license = "AGPL-3.0-or-later"
