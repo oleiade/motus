@@ -9,8 +9,3 @@ members = [
     "crates/*",
 ]
 resolver = "2"
-
-[workspace.dependencies]
-motus = { path = "crates/motus" }
-cli = { path = "crates/motus-cli" }
-wasm = { path = "crates/motus-wasm" }
